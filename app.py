@@ -3,5 +3,11 @@ import os
 def first(items):
     return items[0]
 
-def mean(items):
-    return sum(items) / len(items)
+def last(items):
+    return items[len(items)]
+
+def third(items):
+    return items[3]
+
+def load(path):
+    return open(path).read()
